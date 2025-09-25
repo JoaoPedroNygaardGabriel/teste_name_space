@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "teste_name_space", "teste_name_space\teste_name_space.csproj", "{D0265922-0C32-462C-A47E-2A61CBACDD1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mini_atividade_carros", "mini_atividade_carros\mini_atividade_carros.csproj", "{8D4C451C-E1FB-4EFA-ACCC-0F1FDEA83204}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0265922-0C32-462C-A47E-2A61CBACDD1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0265922-0C32-462C-A47E-2A61CBACDD1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0265922-0C32-462C-A47E-2A61CBACDD1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0265922-0C32-462C-A47E-2A61CBACDD1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D4C451C-E1FB-4EFA-ACCC-0F1FDEA83204}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D4C451C-E1FB-4EFA-ACCC-0F1FDEA83204}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D4C451C-E1FB-4EFA-ACCC-0F1FDEA83204}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D4C451C-E1FB-4EFA-ACCC-0F1FDEA83204}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {900818F2-A36B-4204-80A1-B3D484A06FFD}
+	EndGlobalSection
+EndGlobal
